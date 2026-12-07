@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="rskind_no_background.png" alt="rsKind Logo" width="140" />
+  <img src="../rskind_no_background.png" alt="rsKind Logo" width="140" />
 </p>
 
 # rsKind — Engineering the Agentic Era
