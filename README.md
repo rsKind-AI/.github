@@ -1,0 +1,2 @@
+# .github
+rsKind-AI
